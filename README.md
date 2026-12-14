@@ -30,6 +30,6 @@ I'm a software developer who enjoys turning ideas into practical digital solutio
 🤝 Let's Connect
 
 - GitHub: https://github.com/Promza-20
-- LinkedIn: Add your LinkedIn profile link here.
+- LinkedIn: https://www.linkedin.com/in/promedi-ilunga-1153793a3?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 I'm always open to learning, collaborating and exploring opportunities in software development.
